@@ -1,0 +1,20 @@
+kappa 1/7 t_3 [0.028235700868993 +/- 1.53e-16]
+kappa 1/3 t_3 [0.054590744602904 +/- 4.44e-16]
+kappa 3/4 t_3 [0.093838307309270 +/- 1.92e-16]
+kappa 1 t_3 [0.11111111111111 +/- 1.12e-15]
+kappa 4/3 t_3 [0.12993399883962 +/- 4.41e-17]
+kappa 3 t_3 [0.18911359437199 +/- 5.27e-16]
+kappa 7 t_3 [0.25434709272683 +/- 2.75e-15]
+133 strict determinants and ratios; reversed and repeated rows rejected
+tilt ratios from polynomial moments: 98 degrees
+
+order 80: 200 volume-kernel checks; max discrepancy 4.82e-08
+order 152: 200 volume-kernel checks; max discrepancy 3.18e-09
+sign, half-factor and omitted volume Jacobian controls rejected
+
+65 digits; order 64 200 checks; max discrepancy 3.26454e-23
+65 digits; order 112 200 checks; max discrepancy 1.5532e-56
+sign, half factor and Jacobian controls rejected
+
+tilted tests: minimum singular values 5.76310658e-05, 5.76310658e-05
+rank checks passed; at zero tilt and with duplicated first block two directions are missed
